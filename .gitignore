@@ -1,18 +1,23 @@
-# Build and Release Folders
-bin-debug/
-bin-release/
-[Oo]bj/
-[Bb]in/
+# OS & editor artifacts
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
 
-# Other files and folders
-.settings/
+# Node / clasp (if you adopt CLI sync later)
+node_modules/
+.clasp.json
 
-# Executables
-*.swf
-*.air
-*.ipa
-*.apk
+# Local data exports & PII guardrails
+*.csv
+*.xlsx
+*.ods
+exports/
+staging/
+secrets/
+*.local.*
 
-# Project files, i.e. `.project`, `.actionScriptProperties` and `.flexProperties`
-# should NOT be excluded as they contain compiler settings and other important
-# information for Eclipse / Flash Builder.
+# Temporary notes & scratch diffs
+*.tmp
+*.bak
